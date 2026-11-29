@@ -1,0 +1,2 @@
+# Design-of-a-Scalable-Enterprise-Network-Infrastructure-using-CISCO-Packet-Tracer
+Designed and simulated a scalable enterprise network infrastructure using Cisco Packet Tracer, implementing VLAN segmentation, inter-VLAN routing, dynamic routing, redundancy, DHCP, and network security. Focused on improving network performance, reliability, scalability, and efficient traffic management across multiple departments.
